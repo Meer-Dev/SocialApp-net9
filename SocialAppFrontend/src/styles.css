@@ -1,0 +1,13 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+i.fa,
+i.fas,
+i.far,
+i.fab {
+  font-family: "Font Awesome 6 Free" !important;
+  font-style: normal;
+  text-transform: none !important;
+}
